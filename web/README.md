@@ -1,3 +1,5 @@
+> **Project status:** As of December 2, 2026, automated data collection and project maintenance have ended. The historical data remains available through GitHub Pages.
+
 # Web Data Visualization
 
 This `/web` page is fully static (HTML + CSS + JavaScript) and designed for GitHub Pages deployment.
